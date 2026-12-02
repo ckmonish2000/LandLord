@@ -8,3 +8,13 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Node
+node_modules/
+
+# Local env files
+.env
+
+# Local data: JSON "database" (users, accounts, properties...) and the WhatsApp
+# session store (device keys = account access). Never commit.
+backend/data/
